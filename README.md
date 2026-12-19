@@ -1,4 +1,4 @@
-🛍️ EuroShop — Plateforme E-commerce
+# EuroShop — Plateforme E-commerce
 
 <p align="center">Une plateforme moderne de commerce électronique développée en PHP et MySQL.
 
