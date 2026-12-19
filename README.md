@@ -409,34 +409,6 @@ Plusieurs mécanismes de sécurité sont intégrés au projet :
 - Gestion centralisée des erreurs.
 - Protection des fichiers sensibles.
 
-## Recommandations avant publication
-
-**Ne jamais ajouter au dépôt public :**
-
-- Les mots de passe de la base de données.
-- Les identifiants SMTP.
-- Les fichiers de configuration privée.
-- Les journaux contenant des informations personnelles.
-- Les emails générés pendant les tests.
-- Les données personnelles des clients.
-- Les sauvegardes privées de la base de données.
-
----
-
-# Tests
-
-Le projet contient des tests automatisés portant notamment sur :
-
-- Les fonctions utilitaires.
-- La validation des données.
-- La pagination.
-
-Pour les lancer :
-
-```bash
-php tests/run.php
-```
-
 ---
 
 # Déploiement
