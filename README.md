@@ -390,7 +390,6 @@ La connexion à la base de données est assurée par **PDO**, à travers le fich
 | `pages` | Pages administrables |
 | `settings` | Paramètres de la boutique |
 
-> **⚠️ Important :** le fichier SQL d'initialisation de la base de données doit être ajouté au dépôt pour permettre aux autres développeurs d'installer le projet facilement. Il doit être débarrassé de toute donnée personnelle ou confidentielle.
 
 ---
 
