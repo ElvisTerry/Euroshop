@@ -1,4 +1,4 @@
-<h1 align="center">🛍️ EuroShop</h1>
+# <h1 align="center"> EuroShop</h1>
 
 <p align="center">
   <strong>Plateforme de commerce électronique développée en PHP et MySQL</strong>
@@ -19,7 +19,7 @@ Le projet a été déployé en ligne avec **InfinityFree**.
 
 ---
 
-## 📑 Table des matières
+#  Table des matières
 
 - [Présentation](#-présentation)
 - [Objectifs du projet](#-objectifs-du-projet)
@@ -38,7 +38,7 @@ Le projet a été déployé en ligne avec **InfinityFree**.
 
 ---
 
-## 📸 Présentation
+# Présentation
 
 EuroShop a pour objectif de proposer une solution complète de vente en ligne, avec une interface destinée aux clients et un espace de gestion réservé aux administrateurs.
 
@@ -49,7 +49,7 @@ Les principales fonctionnalités sont organisées autour de deux espaces :
 
 ---
 
-## 🎯 Objectifs du projet
+# Objectifs du projet
 
 - Développer une plateforme de commerce électronique fonctionnelle.
 - Faciliter l'achat et la vente de produits en ligne.
@@ -63,11 +63,11 @@ Les principales fonctionnalités sont organisées autour de deux espaces :
 
 ---
 
-## ✨ Fonctionnalités
+# Fonctionnalités
 
-### 1. Espace client
+## Espace client
 
-#### 🏠 Boutique et catalogue
+### Boutique et catalogue
 
 - Page d'accueil présentant les produits.
 - Affichage dynamique du catalogue.
@@ -77,14 +77,14 @@ Les principales fonctionnalités sont organisées autour de deux espaces :
 - Affichage des promotions.
 - Mise en avant des ventes flash.
 
-#### 🔎 Recherche
+### Recherche
 
 - Recherche de produits.
 - Suggestions de recherche avec autocomplétion.
 - Filtrage des produits par catégorie.
 - Navigation dans le catalogue.
 
-#### 👤 Gestion des comptes
+### Gestion des comptes
 
 - Inscription des utilisateurs.
 - Connexion et déconnexion.
@@ -93,7 +93,7 @@ Les principales fonctionnalités sont organisées autour de deux espaces :
 - Récupération du mot de passe.
 - Réinitialisation du mot de passe.
 
-#### 🛒 Gestion du panier
+### Gestion du panier
 
 - Ajout de produits au panier.
 - Modification des quantités.
@@ -102,7 +102,7 @@ Les principales fonctionnalités sont organisées autour de deux espaces :
 - Gestion du panier des visiteurs.
 - Fusion du panier invité avec celui du client après connexion.
 
-#### 📦 Gestion des commandes
+### Gestion des commandes
 
 - Passage de commandes.
 - Gestion des adresses de livraison.
@@ -112,7 +112,7 @@ Les principales fonctionnalités sont organisées autour de deux espaces :
 - Consultation des détails d'une commande.
 - Annulation d'une commande lorsque son statut le permet.
 
-#### 💳 Modes de paiement
+### Modes de paiement
 
 Trois modes de paiement sont prévus :
 
@@ -122,7 +122,7 @@ Trois modes de paiement sont prévus :
 
 > **Remarque :** les paiements Mobile Money et par carte bancaire sont **simulés** dans cette version. Ils ne sont pas encore connectés à des passerelles de paiement réelles.
 
-#### ⭐ Autres fonctionnalités
+### Autres fonctionnalités
 
 - Liste de souhaits (Wishlist).
 - Publication d'avis sur les produits.
@@ -132,11 +132,11 @@ Trois modes de paiement sont prévus :
 
 ---
 
-### 2. Espace administrateur
+## Espace administrateur
 
 L'espace administrateur permet de contrôler les différentes activités de la boutique.
 
-#### 📊 Tableau de bord
+### Tableau de bord
 
 - Chiffre d'affaires.
 - Nombre total de commandes.
@@ -149,7 +149,7 @@ L'espace administrateur permet de contrôler les différentes activités de la b
 - Alertes de stocks faibles.
 - Répartition des commandes par statut.
 
-#### 📦 Gestion des produits
+### Gestion des produits
 
 - Ajout de produits.
 - Modification des produits.
@@ -165,14 +165,14 @@ L'espace administrateur permet de contrôler les différentes activités de la b
 - Recherche et filtrage.
 - Exportation des données.
 
-#### 🗂️ Gestion des catégories
+### Gestion des catégories
 
 - Création de catégories.
 - Modification des catégories.
 - Suppression des catégories.
 - Organisation du catalogue.
 
-#### 🛍️ Gestion des commandes
+### Gestion des commandes
 
 - Consultation des commandes.
 - Recherche de commandes.
@@ -183,13 +183,13 @@ L'espace administrateur permet de contrôler les différentes activités de la b
 - Génération de factures imprimables.
 - Exportation des commandes.
 
-#### 👥 Gestion des utilisateurs
+### Gestion des utilisateurs
 
 - Consultation des clients.
 - Consultation des informations détaillées.
 - Gestion des rôles utilisateurs.
 
-#### 🎟️ Gestion des promotions
+### Gestion des promotions
 
 - Création de coupons.
 - Modification des coupons.
@@ -198,13 +198,13 @@ L'espace administrateur permet de contrôler les différentes activités de la b
 - Gestion des réductions.
 - Configuration des ventes flash.
 
-#### ⭐ Gestion des avis
+### Gestion des avis
 
 - Consultation des avis clients.
 - Approbation des avis.
 - Rejet des avis.
 
-#### 📧 Gestion de la newsletter et des emails
+### Gestion de la newsletter et des emails
 
 - Consultation des abonnés.
 - Exportation des abonnés.
@@ -213,20 +213,20 @@ L'espace administrateur permet de contrôler les différentes activités de la b
 - Affichage des détails des emails.
 - Suivi des statuts d'envoi.
 
-#### 📝 Gestion du contenu
+### Gestion du contenu
 
 - Création de pages.
 - Modification des pages.
 - Suppression des pages.
 - Gestion des messages envoyés depuis le formulaire de contact.
 
-#### ⚙️ Paramètres
+### Paramètres
 
 - Accès à l'interface de gestion des paramètres de la boutique.
 
 ---
 
-## 🏗️ Architecture du projet
+# Architecture du projet
 
 EuroShop utilise une architecture **MVC** (Model - View - Controller) afin de séparer les responsabilités et de faciliter la maintenance du code.
 
@@ -236,7 +236,7 @@ EuroShop utilise une architecture **MVC** (Model - View - Controller) afin de s�
 | **View** (Vue) | Représente l'interface visible par les utilisateurs : affichage des produits, des formulaires, des commandes et des tableaux de bord. |
 | **Controller** (Contrôleur) | Reçoit les requêtes, traite les données, appelle les modèles nécessaires et transmet les résultats aux vues. |
 
-### Arborescence
+## Arborescence
 
 ```text
 EuroShop/
@@ -343,7 +343,7 @@ Cette arborescence présente les principaux fichiers et répertoires de l'applic
 
 ---
 
-## 🛠️ Technologies utilisées
+# Technologies utilisées
 
 | Technologie | Rôle |
 |---|---|
@@ -361,13 +361,13 @@ Cette arborescence présente les principaux fichiers et répertoires de l'applic
 
 ---
 
-## 🗄️ Base de données
+# Base de données
 
 EuroShop utilise une base de données **MySQL** pour stocker les informations relatives aux utilisateurs, aux produits, aux commandes et aux différentes opérations de la boutique.
 
 La connexion à la base de données est assurée par **PDO**, à travers le fichier `app/Config/Database.php`.
 
-### Principales tables
+## Principales tables
 
 | Table | Description |
 |---|---|
@@ -394,9 +394,9 @@ La connexion à la base de données est assurée par **PDO**, à travers le fich
 
 ---
 
-## ⚙️ Installation et configuration
+# Installation et configuration
 
-### Prérequis
+## Prérequis
 
 Avant d'installer EuroShop, il faut disposer de :
 
@@ -407,7 +407,7 @@ Avant d'installer EuroShop, il faut disposer de :
 - Extension PHP MBString.
 - Un navigateur web moderne.
 
-### 1. Cloner le dépôt
+## Cloner le dépôt
 
 ```bash
 git clone https://github.com/VOTRE-USERNAME/EuroShop.git
@@ -419,7 +419,7 @@ Accéder au dossier :
 cd EuroShop
 ```
 
-### 2. Créer la base de données
+## Créer la base de données
 
 Dans MySQL, exécuter :
 
@@ -431,7 +431,7 @@ COLLATE utf8mb4_unicode_ci;
 
 Importer ensuite le fichier SQL fourni dans le projet.
 
-### 3. Configurer la connexion à la base de données
+## Configurer la connexion à la base de données
 
 Modifier la configuration de la base de données avec les informations de votre environnement :
 
@@ -447,7 +447,7 @@ Adapter les paramètres en fonction de votre serveur.
 
 > **🔒 Ne jamais publier de véritables identifiants dans un dépôt public.**
 
-### 4. Configurer les emails
+## Configurer les emails
 
 EuroShop dispose d'un système de gestion des emails avec deux modes :
 
@@ -458,13 +458,13 @@ Le fichier `config.local.example.php` fournit un exemple de configuration locale
 
 Pour activer l'envoi réel, renseigner les paramètres SMTP appropriés.
 
-### 5. Configurer Apache
+## Configurer Apache
 
 - Le fichier `.htaccess` situé à la racine permet de rediriger les requêtes vers le répertoire `public/`.
 - Le fichier `public/.htaccess` redirige les requêtes vers `public/index.php`, qui constitue le point d'entrée de l'application.
 - Le serveur Apache doit autoriser les règles de réécriture.
 
-### 6. Exécuter les tests
+## Exécuter les tests
 
 Depuis la racine du projet :
 
@@ -474,7 +474,7 @@ php tests/run.php
 
 ---
 
-## 🔐 Sécurité
+# Sécurité
 
 Plusieurs mécanismes de sécurité sont intégrés au projet :
 
@@ -490,7 +490,7 @@ Plusieurs mécanismes de sécurité sont intégrés au projet :
 - Gestion centralisée des erreurs.
 - Protection des fichiers sensibles.
 
-### Recommandations avant publication
+## Recommandations avant publication
 
 **Ne jamais ajouter au dépôt public :**
 
@@ -504,7 +504,7 @@ Plusieurs mécanismes de sécurité sont intégrés au projet :
 
 ---
 
-## 🧪 Tests
+# Tests
 
 Le projet contient des tests automatisés portant notamment sur :
 
@@ -520,7 +520,7 @@ php tests/run.php
 
 ---
 
-## 🌐 Déploiement
+# Déploiement
 
 EuroShop est actuellement déployé sur **InfinityFree**.
 
@@ -536,10 +536,11 @@ Le déploiement comprend :
 Le code source est hébergé sur GitHub pour faciliter son partage, sa consultation et son évolution.
 
 > **À noter :** GitHub héberge le code source, tandis qu'InfinityFree assure l'hébergement de l'application PHP.
+Lien du site : https://euroshop.great-site.net
 
 ---
 
-## 🚀 Perspectives d'amélioration
+# Perspectives d'amélioration
 
 Plusieurs évolutions peuvent être envisagées :
 
@@ -556,7 +557,7 @@ Plusieurs évolutions peuvent être envisagées :
 
 ---
 
-## 👨‍💻 Auteur
+# Auteur
 
 - **Projet :** EuroShop
 - **Domaine :** Développement web / Commerce électronique
@@ -566,7 +567,7 @@ Ce projet a été réalisé dans le but de mettre en pratique les connaissances 
 
 ---
 
-## 🤝 Contribution
+# Contribution
 
 Les contributions et suggestions d'amélioration sont les bienvenues.
 
@@ -580,7 +581,7 @@ Pour contribuer :
 
 ---
 
-## 📄 Licence
+# Licence
 
 Les conditions de réutilisation, de modification et de distribution de ce projet restent à définir par son auteur.
 
