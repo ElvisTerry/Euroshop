@@ -1,0 +1,11 @@
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /cart
+Disallow: /checkout
+Disallow: /account/
+
+Sitemap: http://localhost/euroshop/sitemap.xml
+
+
+

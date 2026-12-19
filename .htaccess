@@ -1,0 +1,3 @@
+# Rediriger tout le trafic vers /public
+RewriteEngine On
+RewriteRule ^(.*)$ public/$1 [L]
